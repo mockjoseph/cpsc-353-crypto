@@ -69,9 +69,9 @@ def vigenere_decode(message_enc: str, key: str = None) -> str:
 
     return dec_message
 
-message = "HELP ME"
-key = "NONONON"
-enc_message = vigenere_encode(message, key)
-dec_message = vigenere_decode(enc_message, key)
-print(dec_message)
-print(enc_message)
+#message = "HELP ME"
+#key = "NONONON"
+#enc_message = vigenere_encode(message, key)
+#dec_message = vigenere_decode(enc_message, key)
+#print(dec_message)
+#print(enc_message)
