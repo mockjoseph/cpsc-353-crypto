@@ -2,6 +2,11 @@ import random
 
 # Key will be an integer randomized
 # Key represents the number of letters to shift in the alphabet (our 27 character alphabet)
+with open("ciphertext.txt", "r") as f:
+    contents = f.read()        # whole file as one string
+
+
+print(contents)
 KEY = None
 
 # Z = 90 (ascii)
@@ -83,10 +88,10 @@ def dec(enc_message: str, key: int = None) -> str:
             new_char_ascii = 32
 
         dec_letter = chr(new_char_ascii)
-        print(dec_letter)
+        #print(dec_letter)
         dec_message = dec_message + dec_letter
 
-    print(dec_message)
+    #print(dec_message)
     return dec_message
 
 def gen():
